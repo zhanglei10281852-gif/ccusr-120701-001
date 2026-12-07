@@ -4,7 +4,11 @@ let s={unit,boot:1,busClock:0,caps:[3,3,3,3],charge:Array(96).fill(0),indices:Ar
 try{s=JSON.parse(readFileSync(path));if(s.unit!==unit)throw Error('different body');s.boot++;s.busClock=0;s.actualFrame=[];}catch(e){if(e.code!=='ENOENT')throw e;}
 function save(){writeFileSync(path+'.tmp',JSON.stringify(s));renameSync(path+'.tmp',path);}
 function op(x){if(x.op==='read')return s;if(x.boot!==s.boot||!Number.isFinite(x.clock)||x.clock<s.busClock)return {error:'boot or clock'};
-  if(x.op==='attach-sticker'&&typeof x.label==='string'&&x.witness==='contact-tag')s.sticker=x.label;
+  if(x.op==='reset-panel'&&x.witness==='fresh-body'){
+    // 换上全新物理牌身：电荷/灰阶/临时帧/贴码归零，当前采用标尺与板向保留
+    s.charge=Array(96).fill(0);s.indices=Array(96).fill(1);s.actualFrame=[];s.sticker=null;s.caps=[3,3,3,3];
+  }
+  else if(x.op==='attach-sticker'&&typeof x.label==='string'&&x.witness==='contact-tag')s.sticker=x.label;
   else if(x.op==='direction'&&[0,180].includes(x.orientation)&&x.witness==='anchor-contact')s.orientation=x.orientation;
   else if(x.op==='sensor-pad'&&Number.isInteger(x.multipliers)&&x.multipliers>=0&&x.multipliers<=15&&x.witness==='current-pad')s.connectedMultiplier=x.multipliers;
   else if(x.op==='apply-lut'&&Number.isInteger(x.revision)&&x.witness==='read-back-crc'){

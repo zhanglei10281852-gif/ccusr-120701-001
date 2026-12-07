@@ -2,6 +2,9 @@
 
 本地模拟板卡，Node.js 22+（无第三方依赖）。运行 npm test 检查板卡、来件及既有读取端。
 
+应用层（刷新策略、校准电源分配、实领件、换标尺与换签翻转的可复查流程）见 [APP.md](APP.md)，
+端到端台架程序为 `npm run bench`（工作目录可选，保留全部板盘与台账）。
+
 运行 node panel.mjs left 0 盘路径 或 right。TCP 一行 JSON，read 返回真实像素、历史、启动号、时钟和 BUSY。dma 需当前 boot、row(0–7)、12字节行的十六进制 bytes，硬件占2ms。pulse 带 boot、phase（erase、draw、trim）、wave，实际采用缓冲并分别占700/280/130ms；tick 带 boot 与本机 to。重启保留已经着色的96个字节、残影及历史，丢缓冲和本地时钟，从新boot开始。stage 是尚未采用的缓冲。right 的线顺序相反。灯下的 photos.json 为独立读者坐标光学样本。
 
  node pickup.mjs front 0 独立盘 或 case，HTTP GET/POST /ledger，写入 label、image、lot、kind。camera 记录独立照片印记，taken 需此前 camera，returned 需已经实领。在当前端还未返还时不能覆盖其现场牌。设备只记录光学/保管事实，不保证图正确。文件 power-and-wave.json 给同一窗口的可证能量及实测波形、累计余色边界；photos.json 给旧图、初次全刷分支和后继局部图的位置及状态。像素值为0–255灰度，区间半开，实际影像按每点保守误差。
