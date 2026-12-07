@@ -13,3 +13,5 @@ wave-board.mjs 是有公共电极的独立4灰级替身（node wave-board.mjs R-
 node temp-lut.mjs R-301 0 当地盘 启动独立波形存储。read 查双槽原字节和采用，page 带 boot/at/slot/16字节页头 address/hex，可 cut_after 只写部分。adopt 本机只认 64 字节格式、提交字节与CRC，留采用历史；程序另负责验证实际板型、连接和可用范围。格式 LUT1，版本u8、类别u8、器件u16、温带及电极字节8、40字节有符号电压步、CRC32 LE在56、实际提交标记0xa5在63。lut-service.json 给真实断页、旧图仍实见和新标签独立采用前后的现场来件。
 
 wave-board.mjs 第四参数可传 temp-lut 独立存储盘以启用真实读入；direction 需要 anchor-contact，sensor-pad 给当前实际 multipliers 位掩码和 current-pad。带存储盘时 apply-lut 另给实读 crc，且与盘位置、板身、传感插针匹配；记录的 signed steps 在物理 pulse-row 中按实际温带和电极反馈产生不同电荷。LUT3 实测光学中心为24/83/169/230，旧端中心22/86/164/232。fixtures/photos.json 的两条 base 原件与完全展出均具有独立像素和接件身份；legacy-view.mjs 可读 1/front 或2/case。
+
+B-336 与上一张 B-301 使用不同的真实目标片。lut-service.json 的 B-336-current-scope 给变位后两行原物电荷、独立读取的各电极余量、暖档及六字节两位灰阶目标 B-336-target.raw，物理行与读者方向此时一致。

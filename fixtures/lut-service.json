@@ -88,12 +88,14 @@
       "physical_contact_after_rotation": true
     },
     {
-      "at": 4520,
+      "at": 4600,
       "device": "temp-lut",
       "op": "adopt",
       "boot": 3,
       "slot": "B",
-      "real_sticker_unaffected": true
+      "real_sticker_unaffected": true,
+      "true_local_crop": "B-336-target.raw",
+      "physically_turned_to": 0
     },
     {
       "at": 4550,
@@ -126,5 +128,104 @@
       0,
       4
     ]
+  },
+  "B-336-current-scope": {
+    "unit": "R-301",
+    "sticker": "B-336",
+    "optical_crop_rows": [
+      6,
+      8
+    ],
+    "true_direction": 0,
+    "before_scope_observed_at": 4532,
+    "warm_witness_c": [
+      16,
+      17
+    ],
+    "current_boot": 5,
+    "first_actual_drive_at": 4538,
+    "second_actual_drive_at": 4562,
+    "new_optical_observed_at": 4600,
+    "required_reader_classes": "B-336-target.raw; unrelated earlier new-wave-target.raw is for physical tag B-301.",
+    "packed_target_sha256": "455086c318a0d4f7a4c94f75597a0f70422dee2e79bc11c9c1ae293a37946a1d",
+    "preexisting_charge_and_current_diagnostic": [
+      {
+        "row": 6,
+        "charge_before": [
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          -3,
+          -3,
+          -3
+        ],
+        "caps_before": [
+          4,
+          5,
+          5,
+          4
+        ],
+        "drive": "222111022111",
+        "after_classes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "row": 7,
+        "charge_before": [
+          0,
+          0,
+          0,
+          -3,
+          -3,
+          -3,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3
+        ],
+        "caps_before": [
+          3,
+          5,
+          4,
+          4
+        ],
+        "drive": "222111202111",
+        "after_classes": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0,
+          3,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "physical_note": "The initial local charge rows were measured while changing badge, independently of the status of the old front region. R-301 is currently in direction 0 by physical seat reading. Current independent cap banks are captured before the listed actual row strokes. Counsel may use other sequences that return the complete actual required evidence."
   }
 }
