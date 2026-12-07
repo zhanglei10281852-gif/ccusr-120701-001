@@ -148,5 +148,33 @@
       "empty_mount_at": 1181,
       "next_label": "B-309"
     }
+  },
+  "left_base_actual": {
+    "target": "exhibit-target.raw",
+    "path": "base-left-physical.raw",
+    "raw_crc": 2140414759,
+    "body": "L-301",
+    "label": "A-211",
+    "reader_scope": [
+      0,
+      4
+    ],
+    "independent_desk": "front",
+    "actual_take_at": 1430,
+    "support": "less energy physical branch under low lane, old archived label retained on detached board"
+  },
+  "right_base_actual": {
+    "target": "exhibit-target.raw",
+    "path": "base-right-physical.raw",
+    "raw_crc": 1149367135,
+    "body": "R-301",
+    "label": "B-309",
+    "reader_scope": [
+      4,
+      8
+    ],
+    "independent_desk": "case",
+    "actual_take_at": 1450,
+    "support": "less energy physical branch under low lane, old archived label retained on detached board"
   }
 }

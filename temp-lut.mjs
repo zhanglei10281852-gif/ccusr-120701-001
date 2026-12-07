@@ -1,5 +1,5 @@
-import {createServer} from 'node:net';import {readFileSync,writeFileSync,renameSync} from 'node:fs';import {crc32} from 'node:zlib';
-const [unit,port='0',disk]=process.argv.slice(2);let s={unit,boot:1,slotA:'ff'.repeat(64),slotB:'ff'.repeat(64),adopt:'A',nvClock:0,writeLog:[],activation:[]};
+import {createServer} from 'node:net';import {readFileSync,writeFileSync,renameSync} from 'node:fs';import {crc32} from 'node:zlib';import {fileURLToPath} from 'node:url';
+const [unit,port='0',disk]=process.argv.slice(2);let s={unit,boot:1,slotA:readFileSync(fileURLToPath(new URL('fixtures/wave-lut-1.bin',import.meta.url))).toString('hex'),slotB:'ff'.repeat(64),adopt:'A',nvClock:0,writeLog:[],activation:[]};
 try{s=JSON.parse(readFileSync(disk));if(s.unit!==unit)throw Error('wrong body');s.boot++;s.nvClock=0;}catch(e){if(e.code!=='ENOENT')throw e;}
 function save(){writeFileSync(disk+'.tmp',JSON.stringify(s));renameSync(disk+'.tmp',disk);}
 function act(x){if(x.op==='read')return s;if(x.boot!==s.boot||!Number.isInteger(x.at)||x.at<s.nvClock||!['A','B'].includes(x.slot))return {error:'boot slot or clock'};

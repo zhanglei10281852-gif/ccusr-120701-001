@@ -76,14 +76,16 @@
       "device": "optic",
       "own_receipt": "old-crop-before-v3",
       "current_physical_boot": 5,
-      "archive_adopted_before": 1
+      "archive_adopted_before": 1,
+      "fresh_crc": 1303350757
     },
     {
       "at": 4505,
       "device": "temp-lut",
       "flash_physically_complete": "wave-lut-3.bin",
       "slot": "B",
-      "fresh_crc": 1303350757
+      "fresh_crc": 1303350757,
+      "physical_contact_after_rotation": true
     },
     {
       "at": 4520,
@@ -114,5 +116,15 @@
       ],
       "prior_front_still_old": true
     }
-  ]
+  ],
+  "detection": {
+    "default_A_record": "v1 actual original per unit",
+    "recorded_crc_v3": 1303350757,
+    "physical_lane_mask_v3": 4,
+    "at_clock_max_affinity_ms": 26,
+    "display_scope_kept_with_old_table": [
+      0,
+      4
+    ]
+  }
 }
