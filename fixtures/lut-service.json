@@ -1,0 +1,118 @@
+{
+  "chip_family": 769,
+  "board": "R-301",
+  "native_at_slot_A_before": "wave-lut-1.bin",
+  "slot_B_intended": "wave-lut-3.bin",
+  "electrode_limits_delta": {
+    "warm_low_c": [
+      13,
+      16
+    ],
+    "warm_high_c": [
+      19,
+      22
+    ],
+    "max_charge_absolute": 9
+  },
+  "wave_compat": {
+    "archive_LUT1_palette": [
+      22,
+      86,
+      164,
+      232
+    ],
+    "v2_old_revision_contains_same_chip_layout": true,
+    "v3_type2_requires_scan_pad_multiplier_for_columns": [
+      1,
+      1,
+      2,
+      1
+    ]
+  },
+  "actual_order": [
+    {
+      "at": 4400,
+      "device": "temp-lut",
+      "op": "page",
+      "boot": 2,
+      "slot": "B",
+      "address": 0,
+      "physical_bytes": 16
+    },
+    {
+      "at": 4410,
+      "device": "temp-lut",
+      "op": "page",
+      "boot": 2,
+      "slot": "B",
+      "address": 16,
+      "physical_bytes": 16
+    },
+    {
+      "at": 4420,
+      "device": "temp-lut",
+      "op": "page",
+      "boot": 2,
+      "slot": "B",
+      "address": 32,
+      "physical_bytes": 8
+    },
+    {
+      "at": 4430,
+      "device": "temp-lut",
+      "op": "unexpected power loss",
+      "adopted": "A",
+      "boot_after": 3
+    },
+    {
+      "at": 4434,
+      "device": "wave-board",
+      "old_state": "actually displaying rows 0-4 under LUT1",
+      "panel_serial": "R-301",
+      "holder": "front"
+    },
+    {
+      "at": 4460,
+      "device": "optic",
+      "own_receipt": "old-crop-before-v3",
+      "current_physical_boot": 5,
+      "archive_adopted_before": 1
+    },
+    {
+      "at": 4505,
+      "device": "temp-lut",
+      "flash_physically_complete": "wave-lut-3.bin",
+      "slot": "B",
+      "fresh_crc": 1303350757
+    },
+    {
+      "at": 4520,
+      "device": "temp-lut",
+      "op": "adopt",
+      "boot": 3,
+      "slot": "B",
+      "real_sticker_unaffected": true
+    },
+    {
+      "at": 4550,
+      "device": "optic",
+      "own_sample_chip": "R-301",
+      "sticker": "B-336",
+      "reference_col2_multiplier": 2,
+      "scope": [
+        6,
+        8
+      ]
+    },
+    {
+      "at": 4620,
+      "device": "case",
+      "actual_take_new": "B-336",
+      "scope": [
+        6,
+        8
+      ],
+      "prior_front_still_old": true
+    }
+  ]
+}

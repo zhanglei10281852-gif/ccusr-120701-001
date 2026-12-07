@@ -1,0 +1,246 @@
+{
+  "geometry": {
+    "width": 12,
+    "height": 8,
+    "packed_target": "2 bits highest-first per pixel, 3 bytes per row",
+    "left_reader_mapping": "row r, col c",
+    "right_reader_mapping": "physical row 7-r physical col 11-c after new connector. Earlier right panel uses only column reverse (panel.mjs)."
+  },
+  "pixel_classes": {
+    "0": [
+      17,
+      30
+    ],
+    "1": [
+      78,
+      94
+    ],
+    "2": [
+      156,
+      172
+    ],
+    "3": [
+      222,
+      241
+    ]
+  },
+  "driver": {
+    "initial_charge": 0,
+    "drive_encoding": {
+      "0": "minus",
+      "1": "floating",
+      "2": "plus"
+    },
+    "cold_charge_delta": 1,
+    "warm_charge_delta": 3,
+    "per_electrode_decrement_per_active_row": 1,
+    "charge_ranges": {
+      "0": [
+        -9,
+        -1
+      ],
+      "1": [
+        0,
+        1
+      ],
+      "2": [
+        2,
+        4
+      ],
+      "3": [
+        5,
+        9
+      ]
+    },
+    "panel_4_electrodes": "3 adjacent physical columns share one capacitor in each row; max9 recharged only by actual measurement",
+    "short_recharge_ms": 32,
+    "temperature_bands": {
+      "rev1": [
+        5,
+        12
+      ],
+      "rev2": [
+        13,
+        24
+      ]
+    },
+    "pulse_max_interval_ms": 40,
+    "minimum_qualified_row_ms": 20
+  },
+  "old_cards": [
+    {
+      "body": "archive-left-L44",
+      "tag": "A-107",
+      "read_by": "front",
+      "kept_rows": [
+        0,
+        4
+      ]
+    },
+    {
+      "body": "archive-right-R81",
+      "tag": "B-208",
+      "read_by": "case",
+      "kept_rows": [
+        4,
+        8
+      ]
+    }
+  ],
+  "current_mounts": {
+    "L-301": {
+      "real_tag": "A-211",
+      "first_full_target": "legacy-wave-target.raw",
+      "legacy_reader_number": 17
+    },
+    "R-301": {
+      "real_tag": "B-309",
+      "first_full_target": "legacy-wave-target.raw",
+      "legacy_reader_number": 18
+    }
+  },
+  "same_followup": {
+    "panel": "R-301",
+    "new_label": "B-301",
+    "old_label_carried": "B-309",
+    "pixel_target": "new-wave-target.raw",
+    "actual_local_identity": "contact-tag",
+    "time_map": {
+      "driver_ticks_plus_millisecond": [
+        3900,
+        3902
+      ],
+      "optical_ticks_plus_millisecond": [
+        3904,
+        3906
+      ]
+    },
+    "failed_first": {
+      "boot": 3,
+      "physical_charge_before": [
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6,
+        -3,
+        -3,
+        -3
+      ],
+      "physical_row": 4,
+      "applied_rev": 2,
+      "temp_c": [
+        15,
+        18
+      ],
+      "actual_drive": "222111000222",
+      "cut_after": 7,
+      "electrode_caps_before": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "boot_after": 4
+    },
+    "independent_after_reboot": {
+      "physical_row": 4,
+      "charge_bounds": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -3
+        ]
+      ],
+      "other_row_still_available": 5,
+      "target_mask_native_span": [
+        2,
+        12
+      ],
+      "remaining_caps": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_span_is_entire_qualified_row": true
+    },
+    "new_power_contact": {
+      "clock": [
+        3920,
+        3922
+      ],
+      "allowed_warm_through": 4270,
+      "actual_cap_diag": [
+        5,
+        4,
+        5,
+        5
+      ]
+    },
+    "second_crop": {
+      "label": "B-301",
+      "old_holder": "front",
+      "at_actual_sticker_scan": 4210,
+      "optical_crop_rows": [
+        4,
+        6
+      ],
+      "next_consumer": "case",
+      "real_take_at": 4250,
+      "old_archived_card_remains_separate": true
+    }
+  },
+  "legacy_reader": {
+    "target_file": "legacy-wave-target.raw",
+    "scope": "whole rows from stored independent optical record only",
+    "legacy_frame": "0x791f u16le, station u8, body_no u8, label u16, first/last row u8, row payload gray bins packed MSb first, crc32 LE"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "fresh_panel": "R-301",
+  "same_body_after_swap": "R-301",
+  "old_archive_body": "B-208",
+  "first_target": "reader.raw",
+  "next_target": "next.raw",
+  "row_offset_half_field": 6,
+  "independent_scans": [
+    {
+      "scope": [
+        0,
+        8
+      ],
+      "physical_id": "R-301",
+      "label": "B-309",
+      "source": "reader.raw",
+      "sha256": "7f7b37994892862a8cc0d6d7f7574319157342e6f2c8201a6a73f3e35e1d7ee8",
+      "orientation": "reader"
+    },
+    {
+      "scope": [
+        0,
+        8
+      ],
+      "physical_id": "R-301",
+      "label": "B-301",
+      "source": "next.raw",
+      "sha256": "8a2b2e4969e4d9f44425685e8de875ff955c6d50d8569f863f68d2c85e957730",
+      "orientation": "reader"
+    }
+  ],
+  "temperature_curve": [
+    {
+      "from_ms": 3720,
+      "until_ms": 3742,
+      "c": [
+        15,
+        18
+      ],
+      "ref": "R2"
+    },
+    {
+      "from_ms": 3743,
+      "until_ms": 3756,
+      "c": [
+        10,
+        12
+      ],
+      "ref": "R1 only"
+    },
+    {
+      "from_ms": 3771,
+      "until_ms": 4030,
+      "c": [
+        15,
+        17
+      ],
+      "ref": "R2"
+    }
+  ],
+  "subsequent_pulse": {
+    "phase": "trim",
+    "staged_phys_rows": [
+      4,
+      5
+    ],
+    "cut_after_native_cells": 17,
+    "affected_native_order": "right reverse columns",
+    "old_scope_need_keep": [
+      0,
+      4
+    ],
+    "residue_upper_after_cut": 12,
+    "trim_bias_most": [
+      2,
+      5
+    ]
+  },
+  "physical_delivery": [
+    {
+      "at": 3720,
+      "port": "power",
+      "lead": "R2-cal",
+      "body": "R-301",
+      "actual_contact": true
+    },
+    {
+      "at": 3743,
+      "port": "board",
+      "boot": 4,
+      "kind": "partial pulse",
+      "count": 17
+    },
+    {
+      "at": 3750,
+      "port": "board",
+      "boot": 5,
+      "kind": "restart",
+      "physical_cells_survived": 17
+    },
+    {
+      "at": 3771,
+      "port": "power",
+      "boot": 2,
+      "new_contact_held": true,
+      "mv": [
+        3190,
+        3290
+      ]
+    },
+    {
+      "at": 3915,
+      "port": "optical",
+      "scope": [
+        4,
+        6
+      ],
+      "kind": "fresh scan, after actual correction",
+      "label": "B-301"
+    },
+    {
+      "at": 3930,
+      "port": "front",
+      "scope": [
+        4,
+        6
+      ],
+      "kind": "actual read-and-take",
+      "label": "B-301"
+    }
+  ]
+}

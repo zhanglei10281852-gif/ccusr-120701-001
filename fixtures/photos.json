@@ -1,0 +1,152 @@
+{
+  "prior": [
+    {
+      "local": "front",
+      "label": "A-107",
+      "image": "photo-A107",
+      "boot": 8,
+      "valid_rows": [
+        0,
+        4
+      ],
+      "actually_taken_at": 1100,
+      "item_type": "detached archived old card held by receiver",
+      "compatible_acting_on": "replacement panel has separate body ID"
+    },
+    {
+      "local": "case",
+      "label": "B-208",
+      "image": "photo-B208",
+      "boot": 3,
+      "valid_rows": [
+        4,
+        8
+      ],
+      "actually_taken_at": 1120,
+      "item_type": "detached archived old card held by receiver",
+      "compatible_acting_on": "replacement panel has separate body ID"
+    }
+  ],
+  "branch_left": {
+    "left_full_rows": [
+      0,
+      8
+    ],
+    "full_photograph_at": 2300,
+    "right_kept_rows": [
+      4,
+      8
+    ],
+    "right_minimum_actual_at": 1450,
+    "physical_full": "A-211",
+    "physical_min": "B-309",
+    "old_artifact_unchanged": "B-208",
+    "full_reader": "front",
+    "minimum_reader": "case",
+    "archive_scope_only": [
+      0,
+      4
+    ],
+    "full_photo_file": "exhibit-A-latched.raw",
+    "new_actual_taken_at": 2321
+  },
+  "branch_right": {
+    "right_full_rows": [
+      0,
+      8
+    ],
+    "full_photograph_at": 2290,
+    "left_kept_rows": [
+      0,
+      4
+    ],
+    "left_minimum_actual_at": 1430,
+    "physical_full": "B-309",
+    "physical_min": "A-211",
+    "old_artifact_unchanged": "A-107",
+    "full_reader": "case",
+    "minimum_reader": "front",
+    "archive_scope_only": [
+      4,
+      8
+    ],
+    "full_photo_file": "exhibit-B-latched.raw",
+    "new_actual_taken_at": 2309
+  },
+  "next_observations": [
+    {
+      "at": 3620,
+      "local": "front",
+      "label": "B-208",
+      "image": "old-copy",
+      "actual_holder": "case",
+      "accepted": false
+    },
+    {
+      "at": 3660,
+      "local": "case",
+      "label": "B-208",
+      "kind": "returned",
+      "visible_history_keep": true
+    },
+    {
+      "at": 3720,
+      "board": "right",
+      "boot": 4,
+      "photo": "cold-image",
+      "partial_old_rows": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "pending_dma_rows": [
+        4,
+        5
+      ]
+    },
+    {
+      "at": 3915,
+      "board": "right",
+      "boot": 5,
+      "physical_marker": "B-301",
+      "current_observed_error": [
+        0,
+        5
+      ],
+      "measured_residue": [
+        11,
+        16
+      ],
+      "confirmed_scope": [
+        4,
+        6
+      ]
+    },
+    {
+      "at": 3930,
+      "local": "front",
+      "label": "B-301",
+      "image": "verified-new-B301",
+      "kind": "camera",
+      "actual_scope": [
+        4,
+        6
+      ]
+    }
+  ],
+  "current_exhibit": {
+    "left": {
+      "body": "L-301",
+      "old_archive": "A-107",
+      "empty_mount_at": 1175,
+      "next_label": "A-211"
+    },
+    "right": {
+      "body": "R-301",
+      "old_archive": "B-208",
+      "empty_mount_at": 1181,
+      "next_label": "B-309"
+    }
+  }
+}

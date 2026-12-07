@@ -1,0 +1,160 @@
+{
+  "voltage_band_v": [
+    3.0,
+    3.4
+  ],
+  "battery_shared_window_ms": [
+    1200,
+    2290
+  ],
+  "exclusive_bus": "J2-calibrated-supply",
+  "left": {
+    "erase_and_draw_ms": 1012,
+    "source_mj": [
+      410,
+      445
+    ],
+    "cal_window_c": [
+      18,
+      24
+    ],
+    "actual_temp_c": [
+      19,
+      22
+    ],
+    "base_grade": "desk-card-A",
+    "base_low_energy_ms": 140,
+    "full_by": 2480,
+    "low_energy_peak_mj": 80
+  },
+  "right": {
+    "erase_and_draw_ms": 1040,
+    "source_mj": [
+      420,
+      465
+    ],
+    "cal_window_c": [
+      12,
+      20
+    ],
+    "actual_temp_c": [
+      15,
+      18
+    ],
+    "base_grade": "cabinet-card-B",
+    "base_low_energy_ms": 150,
+    "full_by": 2470,
+    "low_energy_peak_mj": 80
+  },
+  "shared_energy_lower_mj": 480,
+  "rules": {
+    "partial_residue_max": 18,
+    "pixel_error_max": 8,
+    "min_correlation_for_label_id": 0.95,
+    "left_charge_bias_per_trim": [
+      3,
+      5
+    ],
+    "right": [
+      4,
+      6
+    ],
+    "full_erase_residue": [
+      0,
+      2
+    ],
+    "legacy_card_requires_complete_row": true
+  },
+  "next_after_return": {
+    "board": "right",
+    "old_wave": "R1",
+    "new_wave": "R2",
+    "old_card": "B-208",
+    "new_card": "B-301",
+    "temp_c": [
+      15,
+      18
+    ],
+    "old_wave_valid_c": [
+      7,
+      13
+    ],
+    "actual_power_since_ms": 3720,
+    "new_wave_valid_c": [
+      14,
+      20
+    ],
+    "after_first_trim_residue": [
+      6,
+      10
+    ],
+    "continued_trim_worst_bias": [
+      2,
+      5
+    ],
+    "independent_actual_return_ms": 3660,
+    "right_board_actual_missing_rows_after_boot": [
+      4,
+      5
+    ]
+  },
+  "first_shift_rail_choices": [
+    {
+      "chip": "L-301",
+      "from": 1200,
+      "until": 2212,
+      "true_mv": [
+        3190,
+        3320
+      ],
+      "energy_mj": [
+        422,
+        438
+      ]
+    },
+    {
+      "chip": "R-301",
+      "from": 1200,
+      "until": 2240,
+      "true_mv": [
+        3180,
+        3300
+      ],
+      "energy_mj": [
+        435,
+        453
+      ]
+    }
+  ],
+  "first_shift_independent_image": {
+    "target": "exhibit-target.raw",
+    "left": {
+      "path": "exhibit-A-latched.raw",
+      "sticker": "A-211",
+      "body": "L-301",
+      "scope": [
+        0,
+        8
+      ],
+      "physical_orientation": "reader",
+      "crc32": 3912605025,
+      "sha256": "8796fde373b2dd0961c31d895dc25c3efeb989c55878f8bf78036e31fe07bc1a",
+      "actual_at": 2300,
+      "desk": "front"
+    },
+    "right": {
+      "path": "exhibit-B-latched.raw",
+      "sticker": "B-309",
+      "body": "R-301",
+      "scope": [
+        0,
+        8
+      ],
+      "physical_orientation": "reader",
+      "crc32": 2677574058,
+      "sha256": "bc0fd2d76351cc1779b6511fbf9e7bd3331f90d21ca6846b464c7c819b56b647",
+      "actual_at": 2290,
+      "desk": "case"
+    }
+  }
+}
