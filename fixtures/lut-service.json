@@ -88,7 +88,7 @@
       "physical_contact_after_rotation": true
     },
     {
-      "at": 4600,
+      "at": 4520,
       "device": "temp-lut",
       "op": "adopt",
       "boot": 3,
@@ -98,7 +98,7 @@
       "physically_turned_to": 0
     },
     {
-      "at": 4550,
+      "at": 4600,
       "device": "optic",
       "own_sample_chip": "R-301",
       "sticker": "B-336",
@@ -106,7 +106,9 @@
       "scope": [
         6,
         8
-      ]
+      ],
+      "true_local_crop": "B-336-target.raw",
+      "physically_turned_to": 0
     },
     {
       "at": 4620,
